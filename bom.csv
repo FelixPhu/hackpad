@@ -1,0 +1,11 @@
+Item,Quantity needed,Sold as,Price (USD),Supplier,Link,Notes
+Seeed Studio XIAO RP2040,1,1 board,4.90,DigiKey,https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010428/14672129,Solder flat to the PCB without header pins
+Cherry MX2A Red switch,6,Single,1.95 each,SparkFun,https://www.sparkfun.com/cherry-mx2a-keyswitch-red.html,Any MX-style switch fits
+DSA 1u keycap (light gray),6,Pack of 10,5.95,Adafruit,https://www.adafruit.com/product/4999,For MX-style switches
+SK6812 MINI-E LED,2,Pack of 10,2.95,Adafruit,https://www.adafruit.com/product/4960,Reverse mount
+M3x16mm screw,4,Pack of 25,3.31,Pololu,https://www.pololu.com/product/2698,Pan head
+M3x5mmx4mm heatset insert,4,Single,0.10 each,KB-3D,https://kb-3d.com/store/inserts-fasteners-adhesives/278-brass-heat-set-threaded-insert-for-plastic-m3x5x4mm.html,5 mm outer diameter and 4 mm long
+Custom PCB (2 layers),1,See quote,See quote,JLCPCB,https://cart.jlcpcb.com/quote,Upload production/gerber.zip
+Case top (3D printed),1,1 print,Self-printed or print service,This repo,https://github.com/FelixPhu/hackpad/blob/main/production/top.step,
+Case middle (3D printed),1,1 print,Self-printed or print service,This repo,https://github.com/FelixPhu/hackpad/blob/main/production/middle.step,
+Case bottom (3D printed),1,1 print,Self-printed or print service,This repo,https://github.com/FelixPhu/hackpad/blob/main/production/bottom.step,
