@@ -56,8 +56,8 @@ I rerouted the PCB, removed the useless mounting hole, and fixed all DRC detecte
 
 ![Rerouted PCB](assets/fixed-pcb.png)
 
-## [ADD DATE]: Updated github, fixed cad
-Time spent: [ADD TIME]
+## 12/31: Updated github, fixed cad
+Time spent: 2h
 
 I basically just updated the cad to make sure that the pcb wuld be able to fit and also fixed the usb-c hole that was previously too small in other versions. I also updated the github so that it is up to date.
 
