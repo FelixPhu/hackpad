@@ -1,64 +1,107 @@
+---
+title: "padpadpadpadpadpad"
+github: "https://github.com/FelixPhu/hackpad"
+description: "Designing a simple 6-key macropad."
+created_at: "2026-08-26"
+total_time: "20h 46m"
+---
+
 # Journal
 
-## August 29, 2026: Devlog 1
-Time spent: 1h 55m
-
-Worked on the hackpad on KiCad (its really messy right now)
-
-![First schematic](assets/devlog-1.png)
-
-## September 1, 2026: Devlog 2
-Time spent: 1h 11m
-
-Basically just redesigned the schematic and started to working in the PCB editor. Still learning how to use KiCad.
-
-![Redesigned schematic](assets/devlog-2.png)
-
-## September 4, 2026: Devlog 3
-Time spent: 2h 48m
-
-(Almost) finished the pcb, planning on adding some art to the top corner. Also made alot of progress on the case cad.
-
-![PCB layout](assets/devlog-3.png)
-
-## September 5, 2026: Devlog 4
-Time spent: 46m
-
-I don't know why I did this, but sunk cost fallacy ig. Decorated my pcb with some stuff.
-
-![PCB with art](assets/devlog-4.png)
-
-## September 6, 2026: Devlog 5
-Time spent: 2h 11m
-
-(almost) Finished the hackpad case, I tried taking inspo from Orpheouspad but it looks really bad lol
-
-![Case CAD](assets/devlog-5.png)
-
-## November 1, 2026: Devlog 6
-Time spent: 5h 38m
-
-Stardance ends in like 1 hr so i gotta be quick bt like i just finished the cad so yeah time to do therrest wish me lucl
-
-![Case CAD with keycaps](assets/devlog-6.png)
-
-## November 1, 2026: Devlog 7
-Time spent: 59m
-
-Finally finished setting up the repo
-
-![GitHub repo](assets/devlog-7.png)
-
-## December 31, 2026: Fixed PCB and worked on overall design
-Time spent: 3h
-
-I rerouted the PCB, removed the useless mounting hole, and fixed all DRC detected errors. Worked on the case and fixed issues like the keycaps being too close to the edge.
-
-![Rerouted PCB](assets/fixed-pcb.png)
-
-## 12/31: Updated github, fixed cad
+# 12/31: Updated github, fixed cad
 Time spent: 2h
 
 I basically just updated the cad to make sure that the pcb wuld be able to fit and also fixed the usb-c hole that was previously too small in other versions. I also updated the github so that it is up to date.
 
-![Updated case CAD](assets/fixed-cad.png)
+![Updated case CAD](https://fabricate.hackclub-assets.com/09754e336ba8f5230882314185a9a33e18e54eea882190a9fa1a05e79d39a4f4/image-png/fixed-cad.png)
+
+# August 29, 2026
+<!-- fabricate:entry 5499 -->
+
+Devlog 1:
+
+Worked on the hackpad on KiCad (its really messy right now)
+
+![](https://fabricate.hackclub-assets.com/6d2be9b1dd84fe362e3ca83114a52fd930460c4a0f0eeec27fcc24df0c020c9e/image-png/Screenshot%202026-08-28%20at%2010.32.14%E2%80%AFPM.png)
+
+**Total time spent: 1h 55m**
+
+# September 1, 2026
+<!-- fabricate:entry 5498 -->
+
+Devlog 2:
+Basically just redesigned the schematic and started to working in the PCB editor. Still learning how to use KiCad.
+
+![](https://fabricate.hackclub-assets.com/f95ecb3f8c56ef7fd1c8a6937a8bc81bd979917e2d5971d06a8b6124d11744ef/image-png/Screenshot%202026-08-31%20at%2010.56.58%E2%80%AFPM.png)
+
+**Total time spent: 1h 11m**
+
+# September 4, 2026
+<!-- fabricate:entry 5497 -->
+
+**Devlog 3:**
+
+(Almost) finished the pcb, planning on adding some art to the top corner. Also made alot of progress on the case cad.
+
+![](https://fabricate.hackclub-assets.com/ebbea26f3b9a9878bbd42fe4ab9a2909363beddd1e6d94ff4e85033025c3afdb/image-png/Screenshot%202026-09-03%20at%2010.59.05%E2%80%AFPM.png)
+
+**Total time spent: 2h 48m**
+
+# September 5, 2026
+<!-- fabricate:entry 5496 -->
+
+**Devlog 4:**
+
+I don't know why I did this, but sunk cost fallacy ig. Decorated my pcb with some stuff.
+
+![](https://fabricate.hackclub-assets.com/4f62f65a24583cfbfa6630b7028a93d8f78f788ae2141bd93580800a930745cf/image-png/Screenshot%202026-09-05%20at%2012.42.44%E2%80%AFAM.png)
+
+**Total time spent: 46m**
+
+# September 6, 2026
+<!-- fabricate:entry 5495 -->
+
+**Devlog 5:**
+(almost) Finished the hackpad case, I tried taking inspo from Orpheouspad but it looks really bad lol
+
+![](https://fabricate.hackclub-assets.com/07748e3e580c441e1d0ca08c6ac877c9ecdea9236a3319638aa490b3adce084f/image-png/Screenshot%202026-09-05%20at%2010.08.54%E2%80%AFPM.png)
+
+**Total time spent: 2h 11m**
+
+# November 1, 2026
+<!-- fabricate:entry 5494 -->
+
+Devlog 6:
+Stardance ends in like 1 hr so i gotta be quick bt like i just finished the cad so yeah time to do therrest wish me lucl
+
+![](https://fabricate.hackclub-assets.com/03b9f566c13e1fa2e7ae0f185b4bab94350340a181ac839915df732e77390089/image-png/Screenshot%202026-10-31%20at%2010.45.09%E2%80%AFPM.png)
+
+**Total time spent: 5h 38m**
+
+# November 1, 2026 (entry 2)
+<!-- fabricate:entry 5493 -->
+
+Devlog 7:
+Finally finished setting up the repo
+
+![](https://fabricate.hackclub-assets.com/fdc506dc1f89fd698bf9539765946bdb5261d0c485c6696af23026d9b7faa0eb/image-png/Screenshot%202026-11-01%20at%201.31.11%E2%80%AFAM.png)
+
+**Total time spent: 59m**
+
+# December 30, 2026: Fixed PCB and worked on overall design
+<!-- fabricate:entry 8634 -->
+
+I rerouted the PCB, removed the useless mounting hole, and fixed all DRC detected errors. Worked on the case and fixed issues like the keycaps being too close to the edge.
+
+![](https://fabricate.hackclub-assets.com/77ded0f1737e1debe6cc3ea27c3e371c2fea41c30b428f24a192a79a2fadd689/image-png/pcb.png)
+
+**Total time spent: 3h**
+
+# December 31, 2026: Updated github, fixed cad
+<!-- fabricate:entry 8751 -->
+
+I basically just updated the cad to make sure that the pcb wuld be able to fit and also fixed the usb-c hole that was previously too small in other versions. I also updated the github so that it is up to date.
+
+![](https://fabricate.hackclub-assets.com/5ba4a80131e82a22add28e1747b6e2128f70d41a376f86eab85b97925522516d/image-png/cad.png)
+
+**Total time spent: 2h 18m**
